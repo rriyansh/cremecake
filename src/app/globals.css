@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Drop Sabrina.woff2 into /public/fonts/. Until then the serif fallback in tailwind.config.ts is used. */
+@font-face {
+  font-family: "Sabrina";
+  src: local("Sabrina"), url("/fonts/Sabrina.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-ivory: #F5F7F2;
+  --sage-primary: #789575;
+  --sage-ink: #789575;
+  --sage-tint: rgba(120, 149, 117, 0.12);
+  --text-on-sage: #F5F7F2;
+  --frame-pad: clamp(14px, 2.2vw, 40px);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg-ivory);
+  color: var(--sage-ink);
+  font-family: "Google Sans Flex", var(--font-dm), "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid var(--sage-ink); outline-offset: 3px; }
+
+/* Text-only entrance animations. Never applied to image containers. */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 1.1s cubic-bezier(.2,.7,.2,1) both; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 1.1s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .rise, .reveal { animation: none; transition: none; opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+.container-x { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: clamp(24px, 4vw, 64px); }
+.btn { display: inline-block; border-radius: 999px; background: var(--sage-primary); color: var(--text-on-sage); padding: .7rem 1.8rem; font-weight: 600; transition: opacity .3s; }
+.btn:hover { opacity: .85; }
+.btn-ghost { display: inline-block; border-radius: 999px; border: 1px solid var(--sage-ink); padding: .7rem 1.8rem; font-weight: 500; transition: background .3s; }
+.btn-ghost:hover { background: var(--sage-tint); }
