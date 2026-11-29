@@ -7,7 +7,7 @@ export default function HeroSection() {
     <section className="bg-sage p-[var(--frame-pad)]" aria-label="Introduction">
       <div className="relative min-h-[calc(100vh-2*var(--frame-pad))] min-h-[calc(100svh-2*var(--frame-pad))] overflow-hidden rounded-[clamp(16px,2vw,30px)] bg-ivory">
         {/* dotted paper texture */}
-        <div aria-hidden className="absolute inset-0 pointer-events-none opacity-25"
+        <div aria-hidden className="absolute inset-0 pointer-events-none opacity-20"
           style={{ backgroundImage: "radial-gradient(#789575 1.2px, transparent 1.3px)", backgroundSize: "34px 34px" }} />
 
         <Header inHero />
@@ -21,8 +21,15 @@ export default function HeroSection() {
         </div>
 
         {/* focal image: static wrapper, z-20 between line 1 (z-40) and line 2 (z-5) */}
-        <div className="absolute z-20 right-[clamp(0px,2vw,40px)] top-[clamp(70px,12vh,160px)] w-[clamp(240px,34vw,560px)] pointer-events-none">
-          <PlaceholderImage src="/images/image1.svg" alt="CRÈME signature coffee and pastry" label="Image 1" aspectRatio="4 / 5" />
+        <div className="absolute z-20 right-[clamp(-34px,2vw,40px)] top-[clamp(92px,13vh,168px)] w-[clamp(250px,34vw,560px)] pointer-events-none">
+          <PlaceholderImage
+            src="/images/image1.png"
+            alt="Coffee splashing from a takeaway cup with roasted beans"
+            aspectRatio="1 / 1"
+            contain
+            priority
+            imageClassName="drop-shadow-[0_24px_28px_rgba(70,84,66,0.16)]"
+          />
         </div>
 
         <svg aria-hidden className="absolute z-[25] left-0 bottom-0 w-full h-[72%] pointer-events-none" viewBox="0 0 1400 1000" preserveAspectRatio="none" fill="none" stroke="#789575">

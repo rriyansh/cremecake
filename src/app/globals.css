@@ -26,7 +26,11 @@ body {
   color: var(--sage-ink);
   font-family: "Google Sans Flex", var(--font-dm), "DM Sans", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
 }
+.font-display { letter-spacing: -0.025em; line-height: 1.02; }
+.font-script { letter-spacing: -0.035em; }
+.font-sub { letter-spacing: -0.01em; }
 :focus-visible { outline: 2px solid var(--sage-ink); outline-offset: 3px; }
 
 /* Text-only entrance animations. Never applied to image containers. */

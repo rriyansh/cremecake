@@ -1,17 +1,35 @@
+import Image from "next/image";
+
 interface Props {
   src: string;
   alt: string;
-  label: string;
   aspectRatio?: string;
   className?: string;
+  imageClassName?: string;
+  contain?: boolean;
+  priority?: boolean;
 }
 
-/** Static wrapper: no transforms, zoom or animation, so swapped-in photography renders cleanly. */
-export default function PlaceholderImage({ src, alt, label, aspectRatio = "4 / 5", className = "" }: Props) {
+/** Fixed-ratio, overflow-safe frame for production photography. */
+export default function PlaceholderImage({
+  src,
+  alt,
+  aspectRatio = "4 / 5",
+  className = "",
+  imageClassName = "",
+  contain = false,
+  priority = false,
+}: Props) {
   return (
-    <div className={`w-full overflow-hidden ${className}`} style={{ aspectRatio }} data-label={label}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt={alt} className="w-full h-full object-cover" loading="lazy" />
+    <div className={`relative w-full overflow-hidden ${className}`} style={{ aspectRatio }}>
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        priority={priority}
+        sizes="(max-width: 768px) 100vw, 50vw"
+        className={`${contain ? "object-contain" : "object-cover saturate-[0.92] contrast-[0.98]"} ${imageClassName}`}
+      />
     </div>
   );
 }

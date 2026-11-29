@@ -16,8 +16,8 @@ export default function MenuPage() {
             <p className="font-sub mt-6 max-w-lg">Everything is vegetarian. Prices are in Indian rupees. Tell us about allergies when you order.</p>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <PlaceholderImage src="/images/image9.svg" alt="Espresso being poured" label="Image 9" aspectRatio="4 / 5" />
-            <PlaceholderImage src="/images/image10.svg" alt="Fresh pastries on the counter" label="Image 10" aspectRatio="4 / 5" />
+            <PlaceholderImage src="/images/image9.jpg" alt="Hand-brewed pour-over coffee dripping through a paper filter" aspectRatio="4 / 5" />
+            <PlaceholderImage src="/images/image10.jpg" alt="Toasted sourdough served with butter and berry preserve" aspectRatio="4 / 5" />
           </div>
         </section>
         <section className="container-x py-20" aria-label="Menu items"><MenuBrowser /></section>

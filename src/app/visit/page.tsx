@@ -21,9 +21,8 @@ export default function Visit() {
               <p><a href={`mailto:${SITE.email}`} className="underline underline-offset-4">{SITE.email}</a></p>
             </address>
             <a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="btn mt-6">Get directions</a>
-            {/* Replace this block with a Google Maps iframe embed (see README checklist) */}
             <div id="map-container" className="mt-8 border border-sage rounded-[16px] overflow-hidden">
-              <PlaceholderImage src="/images/image11.svg" alt="Map placeholder for CRÈME location" label="Image 11" aspectRatio="4 / 3" />
+              <PlaceholderImage src="/images/image11.jpg" alt="Coffee shop exterior framed by potted green plants" aspectRatio="4 / 3" />
             </div>
           </section>
           <section aria-labelledby="reserve">

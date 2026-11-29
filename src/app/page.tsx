@@ -7,9 +7,9 @@ import { SITE, mapsDirections, pageMeta } from "@/lib/site";
 export const metadata = pageMeta(`${SITE.name} | Coffee & Bakery in Vrindavan`, SITE.description, "/");
 
 const preview = [
-  { img: "image3.svg", n: 3, name: "Single-Origin Pour-Over", text: "Brewed to order from small-lot beans, roasted for sweetness." },
-  { img: "image4.svg", n: 4, name: "Butter Croissant", text: "Twenty-seven layers, baked each morning before we open." },
-  { img: "image5.svg", n: 5, name: "Country Sourdough", text: "Forty-eight hours of fermentation, finished in a hot oven." },
+  { img: "image3.jpg", name: "Silky Flat White", alt: "Flat white with leaf latte art in a sculptural white cup", text: "Balanced espresso and velvety microfoam, poured to order." },
+  { img: "image4.jpg", name: "Butter Croissant", alt: "Golden croissants with cream and blueberries on a flower-shaped plate", text: "Hand-laminated layers, baked each morning before we open." },
+  { img: "image5.jpg", name: "Peach & Mint Cooler", alt: "Iced peach and mint infusion in a clear cup", text: "A bright seasonal infusion steeped with fruit and fresh herbs." },
 ];
 
 export default function Home() {
@@ -25,7 +25,7 @@ export default function Home() {
           </p>
           <Link href="/about" className="btn-ghost mt-8">Read our story</Link>
         </Reveal>
-        <PlaceholderImage src="/images/image2.svg" alt="Baker shaping dough at CRÈME" label="Image 2" aspectRatio="4 / 5" />
+        <PlaceholderImage src="/images/image2.jpg" alt="Sunlit sage branches casting shadows on a warm textured wall" aspectRatio="4 / 5" />
       </section>
 
       <section className="bg-tint py-24" aria-labelledby="signature">
@@ -37,7 +37,7 @@ export default function Home() {
           <div className="grid gap-10 mt-14 md:grid-cols-3">
             {preview.map((p) => (
               <article key={p.name}>
-                <PlaceholderImage src={`/images/${p.img}`} alt={p.name} label={`Image ${p.n}`} aspectRatio="4 / 5" />
+                <PlaceholderImage src={`/images/${p.img}`} alt={p.alt} aspectRatio="4 / 5" />
                 <h3 className="font-display text-2xl mt-5">{p.name}</h3>
                 <p className="font-sub text-sm mt-2">{p.text}</p>
               </article>
@@ -48,7 +48,7 @@ export default function Home() {
       </section>
 
       <section className="container-x grid gap-12 py-28 md:grid-cols-2 md:items-center" aria-labelledby="space">
-        <PlaceholderImage src="/images/image6.svg" alt="The CRÈME dining room" label="Image 6" aspectRatio="1 / 1" className="md:order-1" />
+        <PlaceholderImage src="/images/image6.jpg" alt="Iced chocolate coffee topped with cream, chocolate and nuts" aspectRatio="1 / 1" className="md:order-1" />
         <Reveal className="md:order-2">
           <h2 id="space" className="font-display text-5xl md:text-6xl">A room to stay in</h2>
           <p className="font-sub mt-6 max-w-lg leading-relaxed">

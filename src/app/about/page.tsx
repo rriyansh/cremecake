@@ -18,7 +18,7 @@ export default function About() {
         </section>
 
         <section className="container-x grid gap-12 py-12 md:grid-cols-2 md:items-center" aria-labelledby="roast">
-          <PlaceholderImage src="/images/image7.svg" alt="Green coffee beans in the roaster" label="Image 7" aspectRatio="4 / 5" />
+          <PlaceholderImage src="/images/image7.jpg" alt="Freshly roasted coffee beans spilling from a speckled ceramic cup" aspectRatio="4 / 5" />
           <Reveal>
             <h2 id="roast" className="font-display text-4xl md:text-5xl">Roasting for sweetness</h2>
             <p className="font-sub mt-6 leading-relaxed">We buy single-origin lots from small Indian estates and roast them lightly in small batches, aiming for cacao, jaggery and stone fruit rather than smoke. Every roast is cupped before it reaches the bar.</p>
@@ -31,7 +31,7 @@ export default function About() {
             <h2 id="bake" className="font-display text-4xl md:text-5xl">Bread that takes its time</h2>
             <p className="font-sub mt-6 leading-relaxed">Our sourdough starter is fed twice a day. Dough rests for up to 48 hours, croissants are laminated by hand overnight, and everything is baked the morning it is sold.</p>
           </Reveal>
-          <PlaceholderImage src="/images/image8.svg" alt="Baker scoring a sourdough loaf" label="Image 8" aspectRatio="4 / 5" className="md:order-2" />
+          <PlaceholderImage src="/images/image8.jpg" alt="Artisan sourdough loaf and slices on a wooden board beside butter" aspectRatio="4 / 5" className="md:order-2" />
         </section>
 
         <section className="container-x max-w-3xl py-12" aria-labelledby="slow">
