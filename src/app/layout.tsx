@@ -15,9 +15,16 @@ export const metadata: Metadata = {
   description: SITE.description,
   openGraph: {
     title: SITE.name, description: SITE.description, type: "website", url: "/", siteName: SITE.name,
-    images: [{ url: "/images/og-preview.png", width: 1200, height: 630, alt: `${SITE.name} — An Elevated Coffee & Bakery` }],
+    images: [{
+      url: "/images/og-preview-v2.png",
+      secureUrl: `${SITE.url}/images/og-preview-v2.png`,
+      type: "image/png",
+      width: 1200,
+      height: 630,
+      alt: `${SITE.name} — An Elevated Coffee & Bakery`,
+    }],
   },
-  twitter: { card: "summary_large_image", title: SITE.name, description: SITE.description, images: ["/images/og-preview.png"] },
+  twitter: { card: "summary_large_image", title: SITE.name, description: SITE.description, images: ["/images/og-preview-v2.png"] },
 };
 
 const jsonLd = {
@@ -25,7 +32,7 @@ const jsonLd = {
   "@type": "CafeOrCoffeeShop",
   name: SITE.name,
   url: SITE.url,
-  image: `${SITE.url}/images/og-preview.png`,
+  image: `${SITE.url}/images/og-preview-v2.png`,
   telephone: SITE.phone,
   email: SITE.email,
   servesCuisine: ["Coffee", "Bakery", "Cafe"],

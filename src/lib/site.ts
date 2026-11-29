@@ -30,9 +30,16 @@ export function pageMeta(title: string, description: string, path: string): Meta
     alternates: { canonical: path },
     openGraph: {
       title: resolvedTitle, description, type: "website", url: path, siteName: SITE.name,
-      images: [{ url: "/images/og-preview.png", width: 1200, height: 630, alt: `${SITE.name} — An Elevated Coffee & Bakery` }],
+      images: [{
+        url: "/images/og-preview-v2.png",
+        secureUrl: `${SITE.url}/images/og-preview-v2.png`,
+        type: "image/png",
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — An Elevated Coffee & Bakery`,
+      }],
     },
-    twitter: { card: "summary_large_image", title: resolvedTitle, description, images: ["/images/og-preview.png"] },
+    twitter: { card: "summary_large_image", title: resolvedTitle, description, images: ["/images/og-preview-v2.png"] },
   };
 }
 
