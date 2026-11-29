@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE = {
   name: "CRÈME Coffee & Bakery",
-  url: "https://cake.vercel.app",
+  url: "https://cremecake.vercel.app",
   address: "Radha Rani Palace, Parikrama Marg, near Krishna Balram Tree, Vrindavan 281121, India",
   hours: "Daily, 7:00 AM – 9:00 PM",
   phone: "+91 90847 00147",
