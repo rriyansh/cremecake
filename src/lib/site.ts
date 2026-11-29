@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE = {
   name: "CRÈME Coffee & Bakery",
-  url: "https://www.example.com", // TODO: live domain
+  url: "https://cake.vercel.app",
   address: "Radha Rani Palace, Parikrama Marg, near Krishna Balram Tree, Vrindavan 281121, India",
   hours: "Daily, 7:00 AM – 9:00 PM",
   phone: "+91 90847 00147",
@@ -22,15 +22,17 @@ export const NAV = [
 export const mapsDirections = "https://www.google.com/maps/search/?api=1&query=Radha+Rani+Palace+Parikrama+Marg+Krishna+Balram+Tree+Vrindavan+281121";
 
 export function pageMeta(title: string, description: string, path: string): Metadata {
+  const resolvedTitle = path === "/" ? SITE.name : `${title} | ${SITE.name}`;
+
   return {
-    title,
+    title: { absolute: resolvedTitle },
     description,
     alternates: { canonical: path },
     openGraph: {
-      title, description, type: "website", url: path, siteName: SITE.name,
+      title: resolvedTitle, description, type: "website", url: path, siteName: SITE.name,
       images: [{ url: "/images/og-preview.png", width: 1200, height: 630, alt: `${SITE.name} — An Elevated Coffee & Bakery` }],
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/images/og-preview.png"] },
+    twitter: { card: "summary_large_image", title: resolvedTitle, description, images: ["/images/og-preview.png"] },
   };
 }
 

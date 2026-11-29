@@ -4,7 +4,7 @@ import PlaceholderImage from "@/components/PlaceholderImage";
 import Reveal from "@/components/Reveal";
 import { SITE, mapsDirections, pageMeta } from "@/lib/site";
 
-export const metadata = pageMeta(`${SITE.name} | Coffee & Bakery in Vrindavan`, SITE.description, "/");
+export const metadata = pageMeta(SITE.name, SITE.description, "/");
 
 const preview = [
   { img: "image3.jpg", name: "Silky Flat White", alt: "Flat white with leaf latte art in a sculptural white cup", text: "Balanced espresso and velvety microfoam, poured to order." },
