@@ -28,9 +28,9 @@ export function pageMeta(title: string, description: string, path: string): Meta
     alternates: { canonical: path },
     openGraph: {
       title, description, type: "website", url: path, siteName: SITE.name,
-      images: [{ url: "/images/og-preview.svg", width: 1200, height: 630, alt: SITE.name }],
+      images: [{ url: "/images/og-preview.png", width: 1200, height: 630, alt: `${SITE.name} — An Elevated Coffee & Bakery` }],
     },
-    twitter: { card: "summary_large_image", title, description, images: ["/images/og-preview.svg"] },
+    twitter: { card: "summary_large_image", title, description, images: ["/images/og-preview.png"] },
   };
 }
 
