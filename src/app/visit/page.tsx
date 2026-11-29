@@ -20,8 +20,8 @@ export default function Visit() {
               <p><a href={SITE.phoneHref} className="underline underline-offset-4">{SITE.phone}</a></p>
               <p><a href={`mailto:${SITE.email}`} className="underline underline-offset-4">{SITE.email}</a></p>
             </address>
-            <a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="btn mt-6">Get directions</a>
-            <div id="map-container" className="mt-8 border border-sage rounded-[16px] overflow-hidden">
+            <a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="btn mt-6">Open in Google Maps</a>
+            <div id="map-container" className="mt-8 overflow-hidden">
               <PlaceholderImage src="/images/image11.jpg" alt="Coffee shop exterior framed by potted green plants" aspectRatio="4 / 3" />
             </div>
           </section>

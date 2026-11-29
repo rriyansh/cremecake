@@ -28,18 +28,23 @@ export default function Home() {
         <PlaceholderImage src="/images/image2.jpg" alt="Sunlit sage branches casting shadows on a warm textured wall" aspectRatio="4 / 5" />
       </section>
 
-      <section className="bg-tint py-24" aria-labelledby="signature">
+      <section className="border-y border-sage/25 py-24 md:py-32" aria-labelledby="signature">
         <div className="container-x">
           <Reveal>
             <h2 id="signature" className="font-display text-5xl md:text-6xl">From the counter</h2>
             <p className="font-sub mt-4 max-w-xl">Single-origin coffee and artisanal viennoiserie, made fresh every day.</p>
           </Reveal>
-          <div className="grid gap-10 mt-14 md:grid-cols-3">
-            {preview.map((p) => (
-              <article key={p.name}>
-                <PlaceholderImage src={`/images/${p.img}`} alt={p.alt} aspectRatio="4 / 5" />
-                <h3 className="font-display text-2xl mt-5">{p.name}</h3>
-                <p className="font-sub text-sm mt-2">{p.text}</p>
+          <div className="mt-16 divide-y divide-sage/25 border-y border-sage/25">
+            {preview.map((p, index) => (
+              <article key={p.name} className="grid items-center gap-10 py-14 md:grid-cols-2 md:gap-20 md:py-20">
+                <div className={index % 2 === 1 ? "md:order-2" : ""}>
+                  <PlaceholderImage src={`/images/${p.img}`} alt={p.alt} aspectRatio="4 / 3" />
+                </div>
+                <Reveal className={index % 2 === 1 ? "md:order-1" : ""}>
+                  <p className="font-sub text-sm uppercase tracking-[0.18em] opacity-75">Fresh daily</p>
+                  <h3 className="font-display mt-4 text-4xl md:text-5xl">{p.name}</h3>
+                  <p className="mt-6 max-w-md">{p.text}</p>
+                </Reveal>
               </article>
             ))}
           </div>
@@ -58,16 +63,16 @@ export default function Home() {
       </section>
 
       <section className="container-x pb-8" aria-labelledby="hours">
-        <div className="border border-sage rounded-[24px] p-8 md:p-14 grid gap-10 md:grid-cols-3">
+        <div className="border-y border-sage/30 py-10 md:py-14 grid gap-10 md:grid-cols-3">
           <div>
             <h2 id="hours" className="font-display text-4xl">Visit us</h2>
-            <p className="font-sub text-sm mt-3">{SITE.hours}</p>
+            <p className="font-sub mt-3">{SITE.hours}</p>
           </div>
-          <address className="not-italic font-sub text-sm leading-relaxed">
+          <address className="not-italic font-sub leading-relaxed">
             {SITE.address}
-            <br /><a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Get directions</a>
+            <br /><a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Open in Google Maps</a>
           </address>
-          <div className="font-sub text-sm space-y-2">
+          <div className="font-sub space-y-2">
             <p><a href={SITE.phoneHref} className="underline underline-offset-4">{SITE.phone}</a></p>
             <p><a href={`mailto:${SITE.email}`} className="underline underline-offset-4">{SITE.email}</a></p>
             <Link href="/visit" className="btn mt-3">Reserve a table</Link>

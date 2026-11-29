@@ -19,7 +19,7 @@ export const NAV = [
   { label: "Visit", href: "/visit" },
 ] as const;
 
-export const mapsDirections = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(SITE.address)}`;
+export const mapsDirections = "https://www.google.com/maps/search/?api=1&query=Radha+Rani+Palace+Parikrama+Marg+Krishna+Balram+Tree+Vrindavan+281121";
 
 export function pageMeta(title: string, description: string, path: string): Metadata {
   return {

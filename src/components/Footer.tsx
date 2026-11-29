@@ -10,7 +10,8 @@ export default function Footer() {
           <p className="font-display text-xl mt-2">Coffee &amp; Bakery</p>
         </div>
         <address className="not-italic font-sub text-sm leading-relaxed space-y-2">
-          <p><a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{SITE.address}</a></p>
+          <p>{SITE.address}</p>
+          <p><a href={mapsDirections} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Open in Google Maps</a></p>
           <p>{SITE.hours}</p>
           <p><a href={SITE.phoneHref} className="underline underline-offset-4">{SITE.phone}</a></p>
           <p><a href={`mailto:${SITE.email}`} className="underline underline-offset-4">{SITE.email}</a></p>
